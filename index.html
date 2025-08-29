@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subnetting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Subnetting</h1>
+    <div class="container">
+        <input class="input" id="ip" type="text" placeholder="IP">
+        <label  class="label" for="">/</label>
+        <input class="input" id="mask" type="text" placeholder="M">
+    </div>
+    <button onclick="functionConvert()" id="btn-convert">Convert</button>
+
+    <div style="display: flex; flex-direction: column; margin-top: 30px;">
+        <label class="label name" for="">IP</label>
+        <div>
+            <label class="label" id="ip-bin" for=""></label>
+            <label class="label decimal" for="" id="ip-dec"></label>
+        </div>
+        <label class="label name" for="">Mask</label>
+        <div>
+            <label class="label" id="mask-bin" for=""></label>
+            <label class="label decimal" for="" id="mask-dec"></label>
+        </div>
+
+        <label class="label name" for="">Network ID</label>
+        <div>
+            <label class="label" for="" id="network-id"></label>
+            <label class="label decimal" for="" id="network-id-dec"></label>
+        </div>
+
+        <label class="label name" for="">Broadcast</label>
+        <div>
+            <label class="label" for="" id="broadcast"></label>
+            <label class="label decimal" for="" id="broadcast-dec"></label>
+        </div>
+
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
